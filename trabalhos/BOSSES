@@ -1,0 +1,8 @@
+import requests
+Url = "https://eldenring.fanapis.com/api/bosses cbfesdawxqr3gh32fg2hh22h"
+Response = requests.get(Url)
+print(Response)
+Dados = Response.json()
+locais = Dados["data"]
+for local in locais:
+    print (local["name"])
